@@ -32,12 +32,12 @@ juce_add_plugin(VocalForge
     VST3_CATEGORIES Fx)
 
 target_sources(VocalForge PRIVATE
-    Source/DSP.h
-    Source/Params.h
-    Source/PluginProcessor.h
-    Source/PluginProcessor.cpp
-    Source/PluginEditor.h
-    Source/PluginEditor.cpp)
+    DSP.h
+    Params.h
+    PluginProcessor.h
+    PluginProcessor.cpp
+    PluginEditor.h
+    PluginEditor.cpp)
 
 target_compile_definitions(VocalForge PUBLIC
     JUCE_WEB_BROWSER=0
